@@ -84,10 +84,10 @@ Crie `automacao/posts/AAAA-MM-DD/` com três arquivos:
 
 Gancho na 1ª linha (com 1 emoji) → 3 a 5 linhas com os fatos principais (um
 emoji por linha) → frase "o que muda pra você" → chamada: salvar, enviar pra
-um amigo e seguir a Auto Prosperità → uma pergunta para comentários → linha
-`Fontes: ...` (nomes, sem links) → 10 a 15 hashtags (sempre #ABCPaulista
-#AutoProsperità + do tema). Máximo 2.200 caracteres. **Não escreva @ de
-perfil** (o @ da loja não foi confirmado).
+um amigo e seguir a **@auto.prosperita** (com ponto) → uma pergunta para
+comentários → linha `Fontes: ...` (nomes, sem links) → 10 a 15 hashtags
+(sempre #ABCPaulista #AutoProsperità + do tema). Máximo 2.200 caracteres.
+Não marque nenhum outro perfil.
 
 ### `fontes.md`
 
