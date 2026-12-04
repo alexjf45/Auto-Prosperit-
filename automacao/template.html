@@ -52,7 +52,7 @@ body{background:#333;font-family:Montserrat,sans-serif;color:var(--txt);display:
 .card p{font-size:.88em;font-weight:600;color:var(--mut);margin-top:8px;line-height:1.3}
 .card p b{color:#fff}
 
-.stat{display:flex;align-items:flex-end;gap:18px;margin-top:36px;flex-wrap:wrap}
+.stat{display:flex;align-items:flex-end;gap:18px;margin-top:36px;flex-wrap:nowrap;max-width:100%}
 .stat .v{font-family:Anton;line-height:.85;color:#fff;letter-spacing:-3px}
 .stat .v i{font-style:normal;color:var(--y)}
 .stat .u{font-family:Anton;font-size:70px;color:var(--y);line-height:1;padding-bottom:14px}
@@ -165,13 +165,17 @@ window.fitAll = () => {
     const body = sl.querySelector('.body'); if(!body) return;
     const fits = [...body.querySelectorAll('.fit')];
     fits.forEach(el=>el.style.fontSize=el.dataset.max+'px');
-    const tooBig = () => body.scrollHeight > body.clientHeight + 1 || fits.some(el=>el.scrollWidth > el.clientWidth + 1);
+    const br = () => body.getBoundingClientRect().right + 1;
+    const wide = el => el.scrollWidth > el.clientWidth + 1 || el.getBoundingClientRect().right > br();
+    const tall = () => body.scrollHeight > body.clientHeight + 1;
+    const tooBig = () => tall() || body.scrollWidth > body.clientWidth + 1 || fits.some(wide);
+    const dec = el => { const cur=parseFloat(el.style.fontSize); if(cur>+el.dataset.min){el.style.fontSize=(cur-2)+'px'; return true;} return false; };
     let guard = 0;
-    while(tooBig() && guard++ < 200){
-      let changed = false;
-      fits.forEach(el=>{const cur=parseFloat(el.style.fontSize); if(cur>+el.dataset.min){el.style.fontSize=(cur-2)+'px'; changed=true;}});
-      if(!changed) break;
-    }
+    // 1) o que estoura na largura encolhe sozinho
+    while(fits.some(wide) && guard++ < 300){ if(!fits.filter(wide).map(dec).some(Boolean)) break; }
+    // 2) se ainda não couber na altura, encolhe tudo junto
+    guard = 0;
+    while(tooBig() && guard++ < 300){ if(!fits.map(dec).some(Boolean)) break; }
     if(tooBig()) over.push(sl.id);
   });
   return over;
