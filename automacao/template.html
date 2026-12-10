@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>Post diário – Auto Prosperità</title>
+<title>Post diário – Prosperità Collection</title>
 <style>
 @font-face{font-family:Anton;src:url(assets/fonts/anton-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:Anton;src:url(assets/fonts/anton-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20CF,U+2C60-2C7F,U+A720-A7FF}
@@ -12,17 +12,17 @@
 @font-face{font-family:Montserrat;font-weight:800;src:url(assets/fonts/montserrat-latin-800-normal.woff2) format('woff2')}
 @font-face{font-family:Montserrat;font-weight:900;src:url(assets/fonts/montserrat-latin-900-normal.woff2) format('woff2')}
 
-:root{--y:#F8D000;--bg:#0D0D0F;--card:#18181C;--line:#2A2A30;--txt:#F4F4F2;--mut:#A9A9B0;--red:#FF4B3E}
+:root{--y:#E2A852;--gold:linear-gradient(180deg,#FADA96 0%,#E2A852 55%,#B27830 100%);--bg:#0D0D0F;--card:#18181C;--line:#2A2A30;--txt:#F4F4F2;--mut:#A9A9B0;--red:#FF4B3E}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#333;font-family:Montserrat,sans-serif;color:var(--txt);display:flex;flex-direction:column;gap:40px;align-items:center;padding:40px}
 .slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--bg)}
-.slide::before{content:"";position:absolute;inset:0;background:radial-gradient(1200px 700px at 110% -10%,rgba(248,208,0,.13),transparent 60%),radial-gradient(900px 600px at -20% 120%,rgba(248,208,0,.07),transparent 60%)}
+.slide::before{content:"";position:absolute;inset:0;background:radial-gradient(1200px 700px at 110% -10%,rgba(226,168,82,.13),transparent 60%),radial-gradient(900px 600px at -20% 120%,rgba(226,168,82,.07),transparent 60%)}
 .slide::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:54px 54px}
 .slide.alerta{background:#140606}
 .slide.alerta::before{background:radial-gradient(1000px 700px at 50% 0%,rgba(255,75,62,.28),transparent 65%)}
 
 .top{position:absolute;top:30px;left:84px;right:84px;display:flex;justify-content:space-between;align-items:center;z-index:3}
-.top img{height:100px;display:block}
+.top img{height:110px;display:block}
 .chip{font-weight:800;font-size:20px;letter-spacing:3px;text-transform:uppercase;border:2px solid var(--y);color:var(--y);padding:10px 18px;border-radius:40px;max-width:520px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .alerta .chip{border-color:var(--red);color:var(--red)}
 .foot{position:absolute;left:84px;right:84px;bottom:48px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:22px;color:var(--mut);letter-spacing:2px;z-index:3}
@@ -34,19 +34,19 @@ body{background:#333;font-family:Montserrat,sans-serif;color:var(--txt);display:
 
 /* área útil: entre o topo (150) e o rodapé (1200) */
 .body{position:absolute;left:84px;right:84px;top:170px;bottom:150px;display:flex;flex-direction:column;justify-content:center;z-index:2}
-.kicker{align-self:flex-start;background:var(--y);color:#111;font-weight:900;font-size:26px;letter-spacing:3px;text-transform:uppercase;padding:10px 20px;transform:skew(-8deg)}
+.kicker{align-self:flex-start;background:var(--gold);color:#111;font-weight:900;font-size:26px;letter-spacing:3px;text-transform:uppercase;padding:10px 20px;transform:skew(-8deg)}
 .kicker>span{display:inline-block;transform:skew(8deg)}
 .alerta .kicker{background:var(--red);color:#fff}
 .h{font-family:Anton;font-weight:400;text-transform:uppercase;line-height:.95;letter-spacing:.5px;margin-top:28px}
-.h em{font-style:normal;color:var(--y)}
-.alerta .h em{color:var(--red)}
+.h em{font-style:normal;color:var(--y);background:var(--gold);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.alerta .h em{color:var(--red);background:none;-webkit-text-fill-color:var(--red)}
 .p{font-size:34px;font-weight:600;line-height:1.35;color:#E6E6E6;margin-top:28px}
 .p b,.p strong{color:#fff;font-weight:800}
-.hl{background:linear-gradient(transparent 58%,rgba(248,208,0,.45) 58%);color:#fff;font-weight:800}
+.hl{background:linear-gradient(transparent 58%,rgba(226,168,82,.45) 58%);color:#fff;font-weight:800}
 
 .grid{display:grid;gap:22px;margin-top:40px}
 .card{background:var(--card);border:2px solid var(--line);border-radius:26px;padding:28px 32px;display:flex;gap:26px;align-items:center}
-.card .num{flex:0 0 2.8em;height:2.8em;border-radius:20px;background:var(--y);display:grid;place-items:center;color:#111;font-family:Anton;font-size:44px}
+.card .num{flex:0 0 2.8em;height:2.8em;border-radius:20px;background:var(--gold);display:grid;place-items:center;color:#111;font-family:Anton;font-size:44px}
 .grid{font-size:30px}
 .card h3{font-family:Anton;font-weight:400;font-size:1.55em;text-transform:uppercase;line-height:1.02}
 .card p{font-size:.88em;font-weight:600;color:var(--mut);margin-top:8px;line-height:1.3}
@@ -57,7 +57,7 @@ body{background:#333;font-family:Montserrat,sans-serif;color:var(--txt);display:
 .stat .v i{font-style:normal;color:var(--y)}
 .stat .u{font-family:Anton;font-size:70px;color:var(--y);line-height:1;padding-bottom:14px}
 .alerta .stat .u,.alerta .stat .v i{color:var(--red)}
-.tag{align-self:flex-start;font-weight:900;font-size:28px;letter-spacing:3px;text-transform:uppercase;color:#111;background:var(--y);padding:10px 20px;margin-top:22px}
+.tag{align-self:flex-start;font-weight:900;font-size:28px;letter-spacing:3px;text-transform:uppercase;color:#111;background:var(--gold);padding:10px 20px;margin-top:22px}
 
 .list{margin-top:36px;display:grid;gap:18px}
 .list{font-size:38px}
@@ -69,24 +69,24 @@ body{background:#333;font-family:Montserrat,sans-serif;color:var(--txt);display:
 .capa .body{justify-content:flex-start;top:190px}
 .capa .h{font-size:150px}
 .capa .sub{font-family:Anton;font-size:54px;line-height:1.06;text-transform:uppercase;margin-top:26px;color:#fff}
-.capa .sub em{font-style:normal;color:var(--y)}
+.capa .sub em{font-style:normal;color:var(--y);background:var(--gold);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .capa .stripe{position:absolute;left:0;right:0;bottom:0;height:300px;z-index:1;background:
   linear-gradient(transparent,rgba(13,13,15,.9) 85%),
-  repeating-linear-gradient(-45deg,rgba(248,208,0,.16) 0 30px,transparent 30px 60px)}
+  repeating-linear-gradient(-45deg,rgba(226,168,82,.16) 0 30px,transparent 30px 60px)}
 .capa .date{position:absolute;right:84px;bottom:150px;z-index:3;text-align:right}
 .capa .date b{display:block;font-family:Anton;font-size:64px;color:var(--y);line-height:1}
 .capa .date small{font-weight:800;font-size:20px;letter-spacing:3px;color:var(--mut)}
 
 /* cta */
 .cta .body{align-items:center;text-align:center;justify-content:center;top:60px;bottom:60px}
-.cta .body>img{height:240px;margin-bottom:26px}
+.cta .body>img{height:300px;margin-bottom:22px}
 .cta .h{font-size:112px;margin-top:0}
 .acts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;width:100%}
 .act{background:var(--card);border:2px solid var(--line);border-radius:28px;padding:30px 16px}
 .act svg{width:70px;height:70px;color:var(--y)}
 .act b{display:block;font-family:Anton;font-weight:400;font-size:40px;text-transform:uppercase;margin-top:12px}
 .act p{font-size:20px;font-weight:600;color:var(--mut);margin-top:6px;line-height:1.3}
-.follow{margin-top:44px;display:inline-flex;background:var(--y);color:#111;font-weight:900;font-size:34px;padding:22px 42px;border-radius:70px;text-transform:uppercase}
+.follow{margin-top:44px;display:inline-flex;background:var(--gold);color:#111;font-weight:900;font-size:34px;padding:22px 42px;border-radius:70px;text-transform:uppercase}
 .hazard{position:absolute;left:0;right:0;height:26px;background:repeating-linear-gradient(-45deg,var(--y) 0 26px,#111 26px 52px);z-index:2}
 </style>
 </head>
@@ -99,14 +99,14 @@ const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').repl
 // *texto* = destaque amarelo; **texto** = negrito
 const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<em>$1</em>');
 const fmtP = s => esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<span class="hl">$1</span>');
-const ARROW = '<svg viewBox="0 0 56 24"><path d="M2 12h48M40 3l10 9-10 9" fill="none" stroke="#F8D000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="#F8D000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.2 3L17 9"/></svg>';
+const ARROW = '<svg viewBox="0 0 56 24"><path d="M2 12h48M40 3l10 9-10 9" fill="none" stroke="#E2A852" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="#E2A852" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.2 3L17 9"/></svg>';
 const total = P.slides.length;
 const pad = n => String(n).padStart(2,'0');
 
 function frame(s, i, inner, extraClass=''){
   const last = i === total-1;
-  const top = s.tipo==='cta' ? '' : `<div class="top"><img src="assets/logo.png" alt="Auto Prosperità"><div class="chip">${esc(s.chip || P.chip || 'Mercado automotivo')}</div></div>`;
+  const top = s.tipo==='cta' ? '' : `<div class="top"><img src="assets/logo.png" alt="Prosperità Collection"><div class="chip">${esc(s.chip || P.chip || 'Mercado automotivo')}</div></div>`;
   const foot = s.tipo==='cta' ? '' : `<div class="foot"><div class="n">${pad(i+1)}<i>/${pad(total)}</i></div>${last?'':`<div class="swipe">Arraste${ARROW}</div>`}</div>`;
   const src = s.fonte ? `<div class="src">Fonte: ${esc(s.fonte)}</div>` : '';
   return `<section class="slide ${s.tipo} ${s.alerta?'alerta':''} ${extraClass}" id="s${i+1}">${top}${inner}${src}${foot}</section>`;
@@ -141,7 +141,7 @@ const R = {
       <div class="list fit" data-max="44" data-min="26">${(s.itens||[]).map(t=>`<div class="li">${CHECK}<div>${fmtP(t)}</div></div>`).join('')}</div>
     </div>`,
   cta: s => `<div class="hazard" style="top:0"></div><div class="body">
-      <img src="assets/logo.png" alt="Auto Prosperità">
+      <img src="assets/logo.png" alt="Prosperità Collection">
       <h2 class="h">${fmt(s.titulo || 'Fique por dentro do *mercado.*')}</h2>
       <p class="p" style="max-width:860px">${fmtP(s.texto || 'Todo dia uma notícia do mundo automotivo, **sem enrolação**.')}</p>
       <div class="acts">
@@ -149,7 +149,7 @@ const R = {
         <div class="act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></svg><b>Envie</b><p>pra quem vai trocar de carro</p></div>
         <div class="act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M19 8v6M16 11h6"/></svg><b>Siga</b><p>notícia nova todo dia</p></div>
       </div>
-      <div class="follow">Siga a Auto Prosperità</div>
+      <div class="follow">Siga a Prosperità Collection</div>
     </div><div class="hazard" style="bottom:0"></div>`
 };
 

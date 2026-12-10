@@ -1,4 +1,4 @@
-# Rotina diária: post do mercado automotivo no Instagram da Auto Prosperità
+# Rotina diária: post do mercado automotivo no Instagram da Prosperità Collection
 
 Esta é a instrução que a tarefa agendada segue todo dia. Ela roda sem ninguém
 revisando antes de publicar, então **a regra número 1 é não publicar nada que
@@ -6,7 +6,8 @@ não esteja confirmado**. Na dúvida, troque a notícia por uma dica útil (pass
 
 O público é quem compra, vende ou troca carro no **ABC Paulista** (Santo André,
 São Bernardo, São Caetano, Diadema, Mauá, Ribeirão Pires, Rio Grande da Serra)
-e em São Paulo. A loja é a Auto Prosperità, que vende seminovos.
+e em São Paulo. A loja é a **Prosperità Collection** (até 09/12/2026 se chamava Prosperità Collection),
+que vende seminovos. Use sempre o nome novo; nunca escreva "Auto Prosperità".
 
 ## 0. Preparar
 
@@ -47,7 +48,7 @@ pouco ou desatualizado. Temas, em ordem de preferência:
 - Só fatos já acontecidos ou anunciados oficialmente. Nada de boato,
   "pode acontecer", vazamento ou previsão de preço.
 - Proibido: política partidária, falar mal de marca, loja ou pessoa,
-  citar concorrentes, prometer preço/condição da Auto Prosperità, conselho
+  citar concorrentes, prometer preço/condição da Prosperità Collection, conselho
   financeiro taxativo ("compre agora!"), dados pessoais de qualquer pessoa.
 - Não copie texto das matérias: reescreva com suas palavras, curto e direto.
 - Não use fotos nem logos de marcas ou de terceiros: o post é só tipografia,
@@ -71,7 +72,7 @@ Crie `automacao/posts/AAAA-MM-DD/` com três arquivos:
 ```
 
 - Tipos: `capa` (sempre o 1º), `numero`, `texto`, `cards` (2 a 4 itens),
-  `lista` (3 a 5 itens), `cta`. `alerta: true` deixa o slide vermelho (use só
+  `lista` (3 a 5 itens), `cta`. No slide de dica, use `"kicker":"Dica Prosperità Collection"`. `alerta: true` deixa o slide vermelho (use só
   para multa, golpe, recall). `prefixo`, `unidade`, `rotulo`, `fonte` e `chip`
   são opcionais.
 - `*texto*` = destaque amarelo; `**texto**` = negrito.
@@ -84,9 +85,9 @@ Crie `automacao/posts/AAAA-MM-DD/` com três arquivos:
 
 Gancho na 1ª linha (com 1 emoji) → 3 a 5 linhas com os fatos principais (um
 emoji por linha) → frase "o que muda pra você" → chamada: salvar, enviar pra
-um amigo e seguir a **@auto.prosperita** (com ponto) → uma pergunta para
+um amigo e seguir a **@prosperita.collection** (com ponto) → uma pergunta para
 comentários → linha `Fontes: ...` (nomes, sem links) → 10 a 15 hashtags
-(sempre #ABCPaulista #AutoProsperità + do tema). Máximo 2.200 caracteres.
+(sempre #ABCPaulista #ProsperitàCollection + do tema). Máximo 2.200 caracteres.
 Não marque nenhum outro perfil.
 
 ### `fontes.md`
