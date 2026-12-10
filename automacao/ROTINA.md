@@ -6,7 +6,7 @@ não esteja confirmado**. Na dúvida, troque a notícia por uma dica útil (pass
 
 O público é quem compra, vende ou troca carro no **ABC Paulista** (Santo André,
 São Bernardo, São Caetano, Diadema, Mauá, Ribeirão Pires, Rio Grande da Serra)
-e em São Paulo. A loja é a **Prosperità Collection** (até 09/12/2026 se chamava Prosperità Collection),
+e em São Paulo. A loja é a **Prosperità Collection** (até 09/12/2026 se chamava Auto Prosperità),
 que vende seminovos. Use sempre o nome novo; nunca escreva "Auto Prosperità".
 
 ## 0. Preparar
